@@ -1,0 +1,4 @@
+scenario_id,n_worst_runs,var95_days,cvar95_days,avg_cost_lakh_in_worst_5pct
+S1,2500,92.17,97.37,16.8
+S2,2500,84.64,89.08,16.86
+S3,2500,110.78,116.89,19.84

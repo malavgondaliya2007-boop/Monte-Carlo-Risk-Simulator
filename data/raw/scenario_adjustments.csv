@@ -1,0 +1,6 @@
+scenario_id,target_type,target_id,parameter,multiplier
+S2,task,T04,duration,0.8
+S2,task,T04,daily_cost,1.5
+S2,risk,R01,poisson_rate,0.4
+S3,task,ALL,duration,1.1
+S3,risk,ALL,poisson_rate,2.0

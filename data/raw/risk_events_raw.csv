@@ -1,0 +1,4 @@
+event_id,event_name,poisson_rate,delay_median_days,delay_sigma,description
+R01,Scope change request,1.2,3,0.5,Client asks for a new feature; expected 1.2 requests per project (past 5 projects had 0-3)
+R02,Key team member unavailable,0.4,5,0.4,Illness/exams; about 2 such events in 5 past projects
+R03,Third-party API outage,0.6,2,0.6,Payment gateway sandbox downtime; vendor status page history

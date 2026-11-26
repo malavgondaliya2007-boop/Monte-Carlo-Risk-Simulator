@@ -1,0 +1,13 @@
+scenario_id,task_id,task_name,mean_duration_days,criticality_pct,crit_rank
+S1,T09,Testing & QA,9.33,100.0,1
+S1,T02,System Design,9.0,100.0,2
+S1,T08,System Integration,6.66,100.0,3
+S1,T01,Requirements Gathering,6.66,100.0,4
+S1,T10,Bug Fixing,6.0,100.0,5
+S1,T12,Deployment,2.33,100.0,6
+S1,T04,Backend API Development,15.73,99.2,7
+S1,T03,Database Schema Design,5.66,99.2,8
+S1,T07,Payment Gateway Integration,7.32,87.1,9
+S1,T06,User Authentication,4.99,12.1,10
+S1,T05,Frontend UI Development,12.57,0.8,11
+S1,T11,Documentation,3.4,0.0,12

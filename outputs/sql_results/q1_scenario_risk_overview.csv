@@ -1,0 +1,4 @@
+scenario_id,scenario_name,n_simulations,mean_duration_days,min_days,max_days,mean_cost_lakh_inr,p_late,p_over_budget
+S1,Baseline,50000,76.44,51.88,137.15,13.78,0.1623,0.1831
+S2,Mitigated,50000,70.98,44.03,117.8,13.9,0.0467,0.2041
+S3,Stress,50000,91.08,57.1,152.52,16.05,0.6881,0.7113

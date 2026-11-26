@@ -1,0 +1,13 @@
+task_id,task_name,optimistic,most_likely,pessimistic,unit,distribution,predecessors,daily_cost_inr,estimate_source
+T01,Requirements Gathering,4.0,6.0,10.0,days,triangular,,9000,Team lead interview + 3 past student projects
+T02,System Design,5.0,8.0,14.0,days,triangular,T01,12000,Team lead interview
+T03,Database Schema Design,3.0,5.0,9.0,days,triangular,T02,10000,DBMS course lab timings
+T04,Backend API Development,10.0,15.0,25.0,days,lognormal,T03,15000,Past project logs (right-skewed overruns)
+T05,Frontend UI Development,8.0,12.0,20.0,days,lognormal,T02,14000,Past project logs (right-skewed overruns)
+T06,User Authentication,3.0,4.0,8.0,days,triangular,T04,12000,Developer estimate given in 5-day work weeks
+T07,Payment Gateway Integration,4.0,6.0,12.0,days,triangular,T04,13000,Vendor documentation + developer estimate
+T08,System Integration,4.0,6.0,10.0,days,triangular,T05;T06;T07,15000,Team lead interview
+T09,Testing & QA,5.0,8.0,15.0,days,triangular,T08,11000,QA checklist size (120 test cases)
+T10,Bug Fixing,2.0,6.0,10.0,days,normal,T09,12000,Historical defect rate; symmetric uncertainty
+T11,Documentation,2.0,3.0,5.2,days,triangular,T08,7000,Technical writer estimate
+T12,Deployment,1.0,2.0,4.0,days,triangular,T10;T11,10000,DevOps checklist

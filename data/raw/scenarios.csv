@@ -1,0 +1,4 @@
+scenario_id,scenario_name,description,deadline_days,budget_inr,overhead_cost_per_day_inr,fixed_cost_inr
+S1,Baseline,Plan as estimated by the team,85,1500000,15000,150000
+S2,Mitigated,Extra backend developer (T04 duration x0.8 but T04 daily cost x1.5) and scope freeze (R01 rate x0.4),85,1500000,15000,150000
+S3,Stress,All task durations x1.10 and all risk-event rates x2 (pessimistic world),85,1500000,15000,150000
